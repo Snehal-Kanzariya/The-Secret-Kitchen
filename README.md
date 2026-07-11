@@ -62,6 +62,19 @@ The site runs on port 3000 during development and is published via `bun run publ
 - **Phone:** 076009 17009
 - **Instagram:** @thesecretkitchen.rajkot
 
+## 🖼️ Adding Real Restaurant Images
+
+The site currently uses **Unsplash placeholder images**. To replace them with your own restaurant photos:
+
+1. **Google Business Photos** — Visit your Google Business Profile, download photos, and add them to the `public/images/` folder
+2. **Update image URLs** in these components:
+   - `src/components/Hero.tsx` — Hero background image (line ~65)
+   - `src/components/AboutUs.tsx` — About section image (line ~38)
+   - `src/components/MenuHighlights.tsx` — Menu card images (lines ~7-70)
+   - `src/components/Gallery.tsx` — Gallery images (lines ~8-40)
+   - `src/components/InstagramFeed.tsx` — Instagram feed images (lines ~7-50)
+3. Simply replace the Unsplash URLs (starting with `https://images.unsplash.com/...`) with your own image URLs
+
 ## 📄 License
 
 All rights reserved. The Secret Kitchen © 2024
